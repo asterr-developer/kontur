@@ -1,0 +1,13 @@
+/.env
+/.env.*
+!/.env.example
+/vendor/
+/database/*.sqlite*
+/bootstrap/cache/*.php
+/storage/**/*.log
+/storage/framework/cache/**
+/storage/framework/sessions/**
+/storage/framework/views/**
+!**/.gitignore
+/.phpunit.result.cache
+/.playwright-cli/
